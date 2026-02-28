@@ -1,0 +1,20 @@
+robot:
+  lidar2robot_x: 0.26682
+  lidar2robot_y: 0.07178
+  lidar2robot_dis: 0.2763064979
+  lidar2robot_ang: 15.06
+  # 0: 两组xy平行同向
+  # 180 or -180: 两组xy平行反向
+  lidar2robot_ang_xx: 0
+
+topic:
+  odometry_topic: "/imu_pose"
+  cluster_topic: "/depth_clustering/clusters"
+
+function:
+  odometry_en: true
+  cluster_en: false
+
+data_process:
+  delta_dis_threshold: 0.5
+  delta_angle_threshold: 2
